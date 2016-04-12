@@ -1,5 +1,5 @@
 #####개요
-- [리팩토링이란?](https://ko.wikipedia.org/wiki/%EB%94%94%EC%9E%90%EC%9D%B8_%ED%8C%A8%ED%84%B4_(%EC%B1%85))
+- [리팩토링이란?](https://ko.wikipedia.org/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
 
 -------------------------------
 #####진행현황
