@@ -4,7 +4,7 @@
 
 -------------------------------
 #####진행현황
-- [ ] [맛보기 예제 (이돈일)](/KWSStudy/Refactoring/wiki/맛보기 예제)
+- [ ] [맛보기 예제 (이돈일)](맛보기 예제)
 - [ ] [코드의 구린내 (이지훈)](/KWSStudy/Refactoring/wiki/코드의 구린내)
 - [ ] [테스트 작성 (이지훈)](/KWSStudy/Refactoring/wiki/테스트 작성)
 - [ ] [리팩토링 기법 카탈로그에 대해 (이지훈)](/KWSStudy/Refactoring/wiki/리팩토링 기법 카탈로그)
