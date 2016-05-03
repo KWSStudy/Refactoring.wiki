@@ -8,7 +8,20 @@
  - 한달 한번 결석 가능
  - 발표날 빠지면 영구 제명( 천재지변 / 경조사제외 )
  - 자기 발표 부분 [Wiki](https://github.com/KWSStudy/Refactoring/wiki)에 정리 필
- - 스터디 목표 : -
+ - 스터디 목표
+ - wiki 정리시 최상단에 아래 구문 추가 후 한 줄 건너뛴뒤 내용 작성 ex)5/8일 발표, wiki명이 맛보기 예제 일경우
+
+ ```
++++
+categories = ["KWSStudy","Refactoring"]
+date = "2016-05-08T11:00:00+09:00"
+tags = ["Refactoring","맛보기 예제"]
+title = "맛보기 예제"
+description = "Refactoring - 맛보기 예제"
++++
+
+내용
+```
  
 ## 스터디 진행
 ----------------------------------------------------
