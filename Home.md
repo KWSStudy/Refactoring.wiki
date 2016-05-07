@@ -46,7 +46,7 @@ description = "Refactoring - 맛보기 예제"
 6/11(토)
 - [조건문 간결화 (이돈일)](https://github.com/KWSStudy/Refactoring/wiki/조건문 간결화)
 
-6/19(토) 노휘겸 결
+6/19 노휘겸 결
 - [메서드 호출 단순화 (박민규)](https://github.com/KWSStudy/Refactoring/wiki/메서드 호출 단순화)
 
 6/25(토) 노휘겸 결
