@@ -43,12 +43,12 @@ description = "Refactoring - 맛보기 예제"
 6/5  
 - [데이터 체계화 (신민수)](https://github.com/KWSStudy/Refactoring/wiki/데이터 체계화)
 
-6/11(토)
-- [조건문 간결화 (이돈일)](https://github.com/KWSStudy/Refactoring/wiki/조건문 간결화)
+6/11(토) 조아라 결
+- [조건문 간결화 (이지훈)](https://github.com/KWSStudy/Refactoring/wiki/조건문 간결화)
 
 6/19 노휘겸 결
 - [메서드 호출 단순화 (박민규)](https://github.com/KWSStudy/Refactoring/wiki/메서드 호출 단순화)
 
 6/25(토) 노휘겸 결
-- [일반화 처리 (이지훈)](https://github.com/KWSStudy/Refactoring/wiki/일반화 처리)
+- [일반화 처리 (이돈일)](https://github.com/KWSStudy/Refactoring/wiki/일반화 처리)
 - [복합 리팩토링 (신민수)](https://github.com/KWSStudy/Refactoring/wiki/복합 리팩토링)
